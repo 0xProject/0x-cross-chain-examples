@@ -1,9 +1,12 @@
-# 0x Cross-Chain Examples
+# 0x Cross-Chain Examples (Archived)
 
-Example applications demonstrating cross-chain token swaps using the 0x API.
+> **This repository is no longer maintained.**
+>
+> The cross-chain examples have moved to [0xProject/0x-examples](https://github.com/0xProject/0x-examples/), alongside the rest of the 0x API examples.
 
-## Examples
+## Where to find the examples now
 
+<<<<<<< HEAD
 ### [`nodejs/`](./nodejs)
 TypeScript examples showing complete cross-chain swap flows:
 - EVM to Solana (WETH → USDC)
@@ -12,20 +15,9 @@ TypeScript examples showing complete cross-chain swap flows:
 - Tron to EVM (USDT → USDC)
 - EVM to Tron (USDC → USDT)
 - Real-time transaction monitoring
+=======
+- **Headless (Node.js / TypeScript)** — [cross-chain-headless-example](https://github.com/0xProject/0x-examples/tree/main/cross-chain-headless-example)
+- **Streaming quotes (Next.js)** — [cross-chain-streaming-next-app](https://github.com/0xProject/0x-examples/tree/main/cross-chain-streaming-next-app)
+>>>>>>> 7b64e35 (chore: Archive this repo)
 
-### [`nextjs-streaming/`](./nextjs-streaming)
-Next.js app with live streaming quotes:
-- Real-time cross-chain quote updates
-- Server-Sent Events for streaming data
-- Interactive web interface
-
-## Quick Start
-
-1. Get your API key from [0x Dashboard](https://dashboard.0x.org)
-2. Navigate to an example directory
-3. Follow the README instructions
-
-## Requirements
-
-- Node.js 20+
-- 0x API key
+Please open issues and pull requests against [0xProject/0x-examples](https://github.com/0xProject/0x-examples/) going forward.
